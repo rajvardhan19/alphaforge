@@ -2,7 +2,7 @@
 
 **Live page: https://rajvardhan19.github.io/alphaforge/**
 
-AlphaForge is an autonomous research office. Twelve AI roles share one open-weight Llama model and propose, challenge and audit trading ideas on S&P 500 stocks. Fixed statistical gates, not the model, decide what is eligible to trade. A deterministic engine runs two independent $100,000 **paper** accounts and benchmarks them against SPY. The forward record started on December 18, 2026.
+AlphaForge is an autonomous research office. Eighteen roles use local inference and optional paid models to propose, challenge and audit trading ideas on S&P 500 stocks. Fixed statistical gates decide what is eligible to trade. A deterministic engine runs two independent $100,000 **paper** accounts and benchmarks them against SPY. The forward record started on December 18, 2026.
 
 The page is a read-only snapshot, rebuilt every hour from the running firm. It shows the paper portfolio, daily market scans, AI meeting transcripts and rejected ideas. Raw historical price series are left out, so the interactive sandbox from the private dashboard is not included.
 
