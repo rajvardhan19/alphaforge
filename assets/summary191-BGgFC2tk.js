@@ -1,0 +1,1 @@
+var e={counts:{meetings:544,companies:275,revisions:268,memos:7072,failures:7618,answers:544,approved:0},mentions:{"2026-12-24":{Blaze:[`ADMA`,`ANET`,`ATEX`,`BAH`,`CRTO`,`CVLT`,`IDXX`,`UI`],Nyx:[`AAPL`,`ADMA`,`ANET`,`ATEX`,`BAH`,`CRTO`,`CVLT`,`EXEL`,`HRMY`,`IDXX`,`PTC`,`UI`]}}};export{e as t};
